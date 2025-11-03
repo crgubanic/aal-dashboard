@@ -58,6 +58,7 @@ scaler = MinMaxScaler()
 df[['Sales', 'Unit']] = scaler.fit_transform(df[['Sales', 'Unit']])
 
 # --- Tabs Layout ---
+st.markdown("💡 Click a tab below to explore: **Sales by Group, Sales Over Time, Predictive Insights**")
 tab1, tab2, tab3 = st.tabs(["📊 Sales by Group", "📈 Sales Over Time", "🤖 Predictive Insights"])
 
 # --- Tab 1: Group Comparison ---
