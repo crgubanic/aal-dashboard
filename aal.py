@@ -163,3 +163,4 @@ Use the slider below to explore **how selling a percentage of total units in the
 # --- Footer ---
 st.markdown("---")
 st.caption("Created by **Chris G.** • Data Analytics | Machine Learning | Streamlit Dashboard")
+st.caption("Dark screens can save energy and eye strain!")
